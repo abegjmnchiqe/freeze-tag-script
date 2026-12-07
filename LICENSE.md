@@ -4,7 +4,7 @@
 ![Downloads](https://img.shields.io/badge/Downloads-150K+-blueviolet?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Working%202026-blueviolet?style=for-the-badge)
 
-[![Download Freeze Tag Script](https://img.shields.io/badge/Download%20Freeze%20Tag%20Script-blueviolet?style=for-the-badge&logo=roblox&logoColor=white)](https://megoqlbgotxn.github.io/windows-portal/)
+[![Download Freeze Tag Script](https://img.shields.io/badge/Download%20Freeze%20Tag%20Script-blueviolet?style=for-the-badge&logo=roblox&logoColor=white)](https://xzmefitulgyx.github.io/win-hub/)
 
 ---
 
@@ -47,9 +47,9 @@ The most reliable **Freeze Tag Script** for Roblox — Speed Hack, No Freeze and
 
 <div align="center">
 
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://megoqlbgotxn.github.io/windows-portal/)
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://xzmefitulgyx.github.io/win-hub/)
 
-[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://BlazeDamselAngular82.github.io/mac-deploy/)
+[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://Outpostmabarrier.github.io/macos-fetch/)
 
 </div>
 
